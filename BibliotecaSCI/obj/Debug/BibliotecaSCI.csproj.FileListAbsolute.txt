@@ -1,0 +1,6 @@
+C:\SCI\SCI\BibliotecaSCI\obj\Debug\BibliotecaSCI.csproj.AssemblyReference.cache
+C:\SCI\SCI\BibliotecaSCI\obj\Debug\BibliotecaSCI.csproj.CoreCompileInputs.cache
+C:\SCI\SCI\BibliotecaSCI\bin\Debug\BibliotecaSCI.dll
+C:\SCI\SCI\BibliotecaSCI\bin\Debug\BibliotecaSCI.pdb
+C:\SCI\SCI\BibliotecaSCI\obj\Debug\BibliotecaSCI.dll
+C:\SCI\SCI\BibliotecaSCI\obj\Debug\BibliotecaSCI.pdb

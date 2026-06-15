@@ -1,0 +1,10 @@
+C:\SCI\SCI\SCI\obj\Debug\SCI.csproj.AssemblyReference.cache
+C:\SCI\SCI\SCI\obj\Debug\SCI.csproj.CoreCompileInputs.cache
+C:\SCI\SCI\SCI\bin\Debug\SCI.exe.config
+C:\SCI\SCI\SCI\bin\Debug\SCI.exe
+C:\SCI\SCI\SCI\bin\Debug\SCI.pdb
+C:\SCI\SCI\SCI\bin\Debug\BibliotecaSCI.dll
+C:\SCI\SCI\SCI\bin\Debug\BibliotecaSCI.pdb
+C:\SCI\SCI\SCI\obj\Debug\SCI.csproj.Up2Date
+C:\SCI\SCI\SCI\obj\Debug\SCI.exe
+C:\SCI\SCI\SCI\obj\Debug\SCI.pdb
